@@ -1,0 +1,15 @@
+{
+  "name": "ISO 45001 — Toolkit SST",
+  "short_name": "SST Dashboard",
+  "description": "Tableau de bord opérationnel ISO 45001 : DUER, KPI, plan d'action, conformité légale, incidents.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7F6F2",
+  "theme_color": "#C97F0A",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
